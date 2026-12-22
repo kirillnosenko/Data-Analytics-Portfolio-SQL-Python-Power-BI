@@ -10,6 +10,14 @@ SELECT
     COUNT(*) AS total_employees
 FROM employees;
 
+-- Current Employees
+-- Count employees with an active department assignment
+
+SELECT
+    COUNT(DISTINCT emp_no) AS current_employees
+FROM dept_emp
+WHERE to_date = '9999-01-01';
+
 
 -- Employees by gender
 SELECT
