@@ -168,7 +168,7 @@ FROM (
 GROUP BY tenure_group
 ORDER BY MIN(tenure_years);
 
--- Employee departures by department
+-- Departure count by last recorded department
 SELECT
     d.dept_name,
     COUNT(*) AS employees_left
@@ -190,7 +190,7 @@ WHERE rn = 1
 GROUP BY d.dept_name
 ORDER BY employees_left DESC;
 
--- Employee departures by department
+-- departure analysis in percentage 
 SELECT
     d.dept_name,
     COUNT(DISTINCT de.emp_no) AS total_employees,
