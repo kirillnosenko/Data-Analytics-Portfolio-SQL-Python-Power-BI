@@ -11,3 +11,16 @@ The interactive dashboard brings these findings together, making it easier to co
 ## Dashboard Preview
 
 ![HR & Workforce Analytics Dashboard](screenshots/hr_dashboard_overview.png)
+
+## Tools & Technologies
+
+- **SQL (MySQL):** Data exploration, data quality checks, and workforce analysis.
+- **Power BI:** Data modeling, interactive dashboard development, and visualization.
+- **DAX:** Measures and KPI calculations.
+- **GitHub:** Project version control and documentation.
+## Project Structure
+
+- `sql/` — SQL queries for database exploration, data quality checks, and employee analysis.
+- `screenshots/` — Power BI dashboard preview.
+- `documentation/` — Data dictionary and key business findings.
+- `README.md` — Project overview and documentation.
