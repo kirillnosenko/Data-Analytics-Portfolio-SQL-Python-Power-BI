@@ -14,7 +14,7 @@ The interactive dashboard brings these findings together, making it easier to co
 
 ### Overall Workforce
 
-![HR Dashboard - All Departments](screenshots/hr_dashboard_all_departments)
+![HR Dashboard - All Departments](screenshots/hr_dashboard_all_departments.png)
 
 ## Tools & Technologies
 
