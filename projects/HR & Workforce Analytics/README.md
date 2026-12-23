@@ -10,7 +10,11 @@ The interactive dashboard brings these findings together, making it easier to co
 
 ## Dashboard Preview
 
-![HR & Workforce Analytics Dashboard](screenshots/hr_dashboard_overview.png)
+## Dashboard Preview
+
+### Overall Workforce
+
+![HR Dashboard - All Departments](screenshots/hr_dashboard_all_departments)
 
 ## Tools & Technologies
 
